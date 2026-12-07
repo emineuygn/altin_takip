@@ -1,218 +1,5 @@
 [
   {
-    "timestamp": "2026-09-24T18:24:34.342Z",
-    "stores": [
-      {
-        "name": "Altın Anne",
-        "gram": {
-          "n": "-",
-          "h": "-"
-        },
-        "ceyrek": {
-          "n": "-",
-          "h": "-"
-        },
-        "ajda": {
-          "n": "-",
-          "h": "-"
-        },
-        "status": "online"
-      },
-      {
-        "name": "Nadir Gold",
-        "gram": {
-          "n": 7655.63,
-          "h": 7396.74
-        },
-        "ceyrek": {
-          "n": 12958.97,
-          "h": 12520.74
-        },
-        "ajda": {
-          "n": "-",
-          "h": "-"
-        },
-        "status": "online"
-      },
-      {
-        "name": "Aga Külçe",
-        "gram": {
-          "n": 7361.12,
-          "h": 7361.12
-        },
-        "ceyrek": {
-          "n": 11868.71,
-          "h": 11868.71
-        },
-        "ajda": {
-          "n": "-",
-          "h": "-"
-        },
-        "status": "online"
-      },
-      {
-        "name": "Topaloğlu",
-        "gram": {
-          "n": 7273.24,
-          "h": 7273.24
-        },
-        "ceyrek": {
-          "n": 11507.85,
-          "h": 11507.85
-        },
-        "ajda": {
-          "n": "-",
-          "h": "-"
-        },
-        "status": "online"
-      },
-      {
-        "name": "Genç Altın",
-        "gram": {
-          "n": 7650.7,
-          "h": 7344.67
-        },
-        "ceyrek": {
-          "n": 12873.63,
-          "h": 12358.69
-        },
-        "ajda": {
-          "n": 100514.87,
-          "h": 96494.27
-        },
-        "status": "online"
-      },
-      {
-        "name": "Rima Gold",
-        "gram": {
-          "n": "-",
-          "h": "-"
-        },
-        "ceyrek": {
-          "n": "-",
-          "h": "-"
-        },
-        "ajda": {
-          "n": "-",
-          "h": "-"
-        },
-        "status": "online"
-      },
-      {
-        "name": "Samsun Altın",
-        "gram": {
-          "n": 7389.65,
-          "h": 7167.96
-        },
-        "ceyrek": {
-          "n": 12522.4,
-          "h": 12146.73
-        },
-        "ajda": {
-          "n": "-",
-          "h": "-"
-        },
-        "status": "online"
-      },
-      {
-        "name": "Gencay Gold",
-        "gram": {
-          "n": 7259.3,
-          "h": 7005.22
-        },
-        "ceyrek": {
-          "n": 11471.05,
-          "h": 11069.56
-        },
-        "ajda": {
-          "n": 99450.94,
-          "h": 95970.16
-        },
-        "status": "online"
-      },
-      {
-        "name": "Gramal",
-        "gram": {
-          "n": "-",
-          "h": "-"
-        },
-        "ceyrek": {
-          "n": "-",
-          "h": "-"
-        },
-        "ajda": {
-          "n": "-",
-          "h": "-"
-        },
-        "status": "online"
-      },
-      {
-        "name": "Ahlatcı",
-        "gram": {
-          "n": 7289.04,
-          "h": 7070.37
-        },
-        "ceyrek": {
-          "n": 12041.41,
-          "h": 11680.17
-        },
-        "ajda": {
-          "n": 99332.26,
-          "h": 96352.3
-        },
-        "status": "online"
-      },
-      {
-        "name": "Anadolum Altın",
-        "gram": {
-          "n": "-",
-          "h": "-"
-        },
-        "ceyrek": {
-          "n": "-",
-          "h": "-"
-        },
-        "ajda": {
-          "n": "-",
-          "h": "-"
-        },
-        "status": "online"
-      },
-      {
-        "name": "Altın Dükkanı",
-        "gram": {
-          "n": 7428.19,
-          "h": 7142.42
-        },
-        "ceyrek": {
-          "n": "-",
-          "h": "-"
-        },
-        "ajda": {
-          "n": "-",
-          "h": "-"
-        },
-        "status": "online"
-      },
-      {
-        "name": "Altın Denizi",
-        "gram": {
-          "n": 7303.17,
-          "h": 7157.11
-        },
-        "ceyrek": {
-          "n": 11701.49,
-          "h": 11467.46
-        },
-        "ajda": {
-          "n": "-",
-          "h": "-"
-        },
-        "status": "online"
-      }
-    ]
-  },
-  {
     "timestamp": "2026-09-25T13:39:18.095Z",
     "stores": [
       {
@@ -19136,6 +18923,219 @@
         "ceyrek": {
           "n": 11162.79,
           "h": 10939.53
+        },
+        "ajda": {
+          "n": "-",
+          "h": "-"
+        },
+        "status": "online"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-07T21:44:33.881Z",
+    "stores": [
+      {
+        "name": "Altın Anne",
+        "gram": {
+          "n": "-",
+          "h": "-"
+        },
+        "ceyrek": {
+          "n": "-",
+          "h": "-"
+        },
+        "ajda": {
+          "n": "-",
+          "h": "-"
+        },
+        "status": "online"
+      },
+      {
+        "name": "Nadir Gold",
+        "gram": {
+          "n": 7269.12,
+          "h": 7023.3
+        },
+        "ceyrek": {
+          "n": 12210.2,
+          "h": 11797.29
+        },
+        "ajda": {
+          "n": "-",
+          "h": "-"
+        },
+        "status": "online"
+      },
+      {
+        "name": "Aga Külçe",
+        "gram": {
+          "n": 6882.03,
+          "h": 6882.03
+        },
+        "ceyrek": {
+          "n": 11177.4,
+          "h": 11177.4
+        },
+        "ajda": {
+          "n": "-",
+          "h": "-"
+        },
+        "status": "online"
+      },
+      {
+        "name": "Topaloğlu",
+        "gram": {
+          "n": 6827.26,
+          "h": 6827.26
+        },
+        "ceyrek": {
+          "n": 10909.86,
+          "h": 10909.86
+        },
+        "ajda": {
+          "n": "-",
+          "h": "-"
+        },
+        "status": "online"
+      },
+      {
+        "name": "Genç Altın",
+        "gram": {
+          "n": 7226.31,
+          "h": 6987.84
+        },
+        "ceyrek": {
+          "n": 12247.29,
+          "h": 11843.13
+        },
+        "ajda": {
+          "n": 109742.73,
+          "h": 106121.22
+        },
+        "status": "online"
+      },
+      {
+        "name": "Rima Gold",
+        "gram": {
+          "n": "-",
+          "h": "-"
+        },
+        "ceyrek": {
+          "n": "-",
+          "h": "-"
+        },
+        "ajda": {
+          "n": "-",
+          "h": "-"
+        },
+        "status": "online"
+      },
+      {
+        "name": "Samsun Altın",
+        "gram": {
+          "n": "-",
+          "h": "-"
+        },
+        "ceyrek": {
+          "n": "-",
+          "h": "-"
+        },
+        "ajda": {
+          "n": "-",
+          "h": "-"
+        },
+        "status": "online"
+      },
+      {
+        "name": "Gencay Gold",
+        "gram": {
+          "n": 6540.43,
+          "h": 6311.51
+        },
+        "ceyrek": {
+          "n": 10753.68,
+          "h": 10377.3
+        },
+        "ajda": {
+          "n": 92996.07,
+          "h": 89741.21
+        },
+        "status": "online"
+      },
+      {
+        "name": "Gramal",
+        "gram": {
+          "n": "-",
+          "h": "-"
+        },
+        "ceyrek": {
+          "n": "-",
+          "h": "-"
+        },
+        "ajda": {
+          "n": "-",
+          "h": "-"
+        },
+        "status": "online"
+      },
+      {
+        "name": "Ahlatcı",
+        "gram": {
+          "n": 6769.6,
+          "h": 6566.51
+        },
+        "ceyrek": {
+          "n": 12123.44,
+          "h": 11759.73
+        },
+        "ajda": {
+          "n": 92370.06,
+          "h": 89598.96
+        },
+        "status": "online"
+      },
+      {
+        "name": "Anadolum Altın",
+        "gram": {
+          "n": 9456.96,
+          "h": 9159.07
+        },
+        "ceyrek": {
+          "n": 15108.12,
+          "h": 14632.21
+        },
+        "ajda": {
+          "n": "-",
+          "h": "-"
+        },
+        "status": "online"
+      },
+      {
+        "name": "Altın Dükkanı",
+        "gram": {
+          "n": 7208.86,
+          "h": 6931.43
+        },
+        "ceyrek": {
+          "n": "-",
+          "h": "-"
+        },
+        "ajda": {
+          "n": "-",
+          "h": "-"
+        },
+        "status": "online"
+      },
+      {
+        "name": "Altın Denizi",
+        "gram": {
+          "n": 6783.31,
+          "h": 6647.64
+        },
+        "ceyrek": {
+          "n": 11099.21,
+          "h": 10877.23
         },
         "ajda": {
           "n": "-",
