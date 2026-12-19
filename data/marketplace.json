@@ -1,20 +1,20 @@
 {
-  "timestamp": "2026-12-18T14:58:07.427Z",
+  "timestamp": "2026-12-19T14:04:37.643Z",
   "stores": [
     {
       "name": "Altın Denizi",
       "gram": {
-        "price": 6701.71,
+        "price": 6724.73,
         "title": "AltınDenizi Nadir 1 Gram Altın 0.995 (24 Ayar) Külçe Altın",
         "url": "https://www.pazarama.com/altindenizi-nadir-1-gram-altin-0995-24-ayar-kulce-altin-p-8685228150137"
       },
       "ceyrek": {
-        "price": 10878.37,
+        "price": 10902.63,
         "title": "AltınDenizi Ziynet Çeyrek Altın Eski Tarihli T.C. Darphane",
         "url": "https://www.pazarama.com/darphane-ceyrek-altin-ziynet-22-ayar-1-75g-8685228150038-p-8685228150038"
       },
       "ajda": {
-        "price": 60779.74,
+        "price": 60995.5,
         "title": "AltınDenizi Ajda 10 Gram 22 Ayar Altın Bilezik TSE Damgalı",
         "url": "https://www.pazarama.com/altindenizi-ajda-10-gram-22-ayar-altin-bilezik-tse-damgali-p-8685228153527"
       }
@@ -22,17 +22,17 @@
     {
       "name": "Aga Külçe",
       "gram": {
-        "price": 6710.5,
+        "price": 6738.66,
         "title": "AgaKulche 24 Ayar 1 gr 995 Özbağ Külçe Altın",
         "url": "https://www.pazarama.com/agakulche-ozbag-1-gr-995-24-ayar-kulcealtin-p-8684159663341"
       },
       "ceyrek": {
-        "price": 10822.66,
+        "price": 10859.07,
         "title": "AgaKulche Ziynet Çeyrek Altin - Eski (Kulplu)",
         "url": "https://www.pazarama.com/agakulche-ziynet-ceyrek-altin-eski-kulplu-p-8683513300314"
       },
       "ajda": {
-        "price": 63505.55,
+        "price": 63727.74,
         "title": "AgaKulche Ajda Bilezik 10 Gram 22 Ayar Bilezik",
         "url": "https://www.pazarama.com/agakulche-ajda-bilezik-10-gram-22-ayar-bilezik-p-8684159689409"
       }
@@ -40,13 +40,13 @@
     {
       "name": "Altın Anne",
       "gram": {
-        "price": 6818.6,
+        "price": 6843.68,
         "title": "1 gr 24 Ayar Rekor Gram Altın",
         "url": "https://www.pazarama.com/rekor-gram-altin-24-ayar-1gr-995-1-g-rkr-995-alt-p-1-G-RKR-995-ALT"
       },
       "ceyrek": null,
       "ajda": {
-        "price": 63094.17,
+        "price": 63317.16,
         "title": "Düz Sade Ajda Bilezik 22 Ayar 10 GR",
         "url": "https://www.pazarama.com/duz-sade-ajda-bilezik-22-ayar-10-gr-p-10-G-AJD"
       }
@@ -54,7 +54,7 @@
     {
       "name": "Topaloğlu",
       "gram": {
-        "price": 7284,
+        "price": 7303,
         "title": "1 Gram Nadir Altın 24 Ayar Külçe Altın",
         "url": "https://www.pazarama.com/1-gram-nadir-altin-24-ayar-kulce-altin-p-ET357127"
       },
@@ -65,12 +65,12 @@
       "name": "Ahlatcı",
       "gram": null,
       "ceyrek": {
-        "price": 10864.12,
+        "price": 10896.66,
         "title": "Sarrafiye-1 Adet Eski Tarihli Çeyrek Altın",
         "url": "https://www.pazarama.com/sarrafiye-1-adet-eski-tarihli-ceyrek-altin-p-Ahl00233"
       },
       "ajda": {
-        "price": 62078.69,
+        "price": 62267.28,
         "title": "Ahlatcı 10 gr 22 Ayar Ajda Bilezik Standart",
         "url": "https://www.pazarama.com/10-gr-22-ayar-ajda-bilezik-ahlatci-kuyumculuk-p-Ahl00117"
       }
